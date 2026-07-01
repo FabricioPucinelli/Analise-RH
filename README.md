@@ -1,4 +1,4 @@
-# Analise-RH
+# Análise de Rotatividade de Funcionários (HR Attrition Analysis)
 
 Analise para saber quais sao os problemas que fazem as pessoas pedirem desligamento ou serem desligadas da empresa
 
